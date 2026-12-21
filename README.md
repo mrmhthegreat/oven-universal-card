@@ -120,7 +120,7 @@ This project switches mains voltage. Use a properly rated, isolated relay or SSR
 
 ## License
 
-[MIT](LICENSE) © Hassaan Hamd
+[MIT](LICENSE) © Hassaan Ahmad
 
 ## Author
 
